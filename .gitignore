@@ -1,0 +1,8 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.local
+*.tsbuildinfo
+frontend/vite.config.js
+frontend/vite.config.d.ts

@@ -1,0 +1,14 @@
+{
+  "name": "email-saas",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm -r --parallel --filter email-saas-backend --filter email-saas-frontend run dev",
+    "install:all": "pnpm -r install",
+    "services:up": "powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/dev-services.ps1",
+    "services:check": "powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/check-services.ps1",
+    "services:down": "docker compose -p email-saas down",
+    "services:reset": "docker compose -p email-saas down -v",
+    "db:migrate": "powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/db-migrate.ps1"
+  }
+}

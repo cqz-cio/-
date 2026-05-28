@@ -1,0 +1,159 @@
+Starting backend API at http://localhost:3000/api/health
+[2J[3J[H[[90m16:16:53[0m] Starting compilation in watch mode...
+
+[[90m16:16:55[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 40464  - [39m2026/05/28 16:16:57 [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 40464  - [39m2026/05/28 16:16:57 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPrismaModule dependencies initialized[39m[38;5;3m +17ms[39m
+[32m[Nest] 40464  - [39m2026/05/28 16:16:57 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +2ms[39m
+[32m[Nest] 40464  - [39m2026/05/28 16:16:57 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mCryptoModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 40464  - [39m2026/05/28 16:16:57 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mRecipientsModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 40464  - [39m2026/05/28 16:16:57 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTemplatesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 40464  - [39m2026/05/28 16:16:57 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mSuppressionsModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 40464  - [39m2026/05/28 16:16:57 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 40464  - [39m2026/05/28 16:16:57 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mSenderMailboxesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 40464  - [39m2026/05/28 16:16:57 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mSendTasksModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 40464  - [39m2026/05/28 16:16:57 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mHealthController {/api/health}:[39m[38;5;3m +8ms[39m
+[32m[Nest] 40464  - [39m2026/05/28 16:16:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/health, GET} route[39m[38;5;3m +2ms[39m
+[32m[Nest] 40464  - [39m2026/05/28 16:16:57 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/api}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 40464  - [39m2026/05/28 16:16:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/register, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 40464  - [39m2026/05/28 16:16:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/login, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 40464  - [39m2026/05/28 16:16:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/me, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 40464  - [39m2026/05/28 16:16:57 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mSenderMailboxesController {/api/sender-mailboxes}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 40464  - [39m2026/05/28 16:16:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/sender-mailboxes/test, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 40464  - [39m2026/05/28 16:16:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/sender-mailboxes, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 40464  - [39m2026/05/28 16:16:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/sender-mailboxes, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 40464  - [39m2026/05/28 16:16:57 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mRecipientsController {/api/recipients}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 40464  - [39m2026/05/28 16:16:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/recipients/import, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 40464  - [39m2026/05/28 16:16:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/recipients, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 40464  - [39m2026/05/28 16:16:57 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mRecipientGroupsController {/api/recipient-groups}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 40464  - [39m2026/05/28 16:16:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/recipient-groups, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 40464  - [39m2026/05/28 16:16:57 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mTemplatesController {/api/templates}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 40464  - [39m2026/05/28 16:16:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/templates, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 40464  - [39m2026/05/28 16:16:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/templates, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 40464  - [39m2026/05/28 16:16:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/templates/:id, GET} route[39m[38;5;3m +2ms[39m
+[32m[Nest] 40464  - [39m2026/05/28 16:16:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/templates/:id/preview, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 40464  - [39m2026/05/28 16:16:57 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUnsubscribeListController {/api/unsubscribe-list}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 40464  - [39m2026/05/28 16:16:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/unsubscribe-list, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 40464  - [39m2026/05/28 16:16:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/unsubscribe-list, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 40464  - [39m2026/05/28 16:16:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/unsubscribe-list, DELETE} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 40464  - [39m2026/05/28 16:16:57 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mBlacklistController {/api/blacklist}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 40464  - [39m2026/05/28 16:16:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/blacklist, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 40464  - [39m2026/05/28 16:16:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/blacklist, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 40464  - [39m2026/05/28 16:16:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/blacklist, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 40464  - [39m2026/05/28 16:16:57 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mSendTasksController {/api/send-tasks}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 40464  - [39m2026/05/28 16:16:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/send-tasks, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 40464  - [39m2026/05/28 16:16:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/send-tasks, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 40464  - [39m2026/05/28 16:16:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/send-tasks/:id, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 40464  - [39m2026/05/28 16:16:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/send-tasks/:id/items, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 40464  - [39m2026/05/28 16:16:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/send-tasks/:id/pause, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 40464  - [39m2026/05/28 16:16:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/send-tasks/:id/resume, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 40464  - [39m2026/05/28 16:16:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/send-tasks/:id/stop, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 40464  - [39m2026/05/28 16:16:57 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/send-tasks/:id/failed-export, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 40464  - [39m2026/05/28 16:16:57 [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +17ms[39m
+[2J[3J[H[[90m16:25:21[0m] File change detected. Starting incremental compilation...
+
+[[90m16:25:22[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 23040  - [39m2026/05/28 16:25:26 [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 23040  - [39m2026/05/28 16:25:26 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPrismaModule dependencies initialized[39m[38;5;3m +18ms[39m
+[32m[Nest] 23040  - [39m2026/05/28 16:25:26 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +2ms[39m
+[32m[Nest] 23040  - [39m2026/05/28 16:25:26 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mCryptoModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 23040  - [39m2026/05/28 16:25:26 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mRecipientsModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 23040  - [39m2026/05/28 16:25:26 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTemplatesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 23040  - [39m2026/05/28 16:25:26 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mSuppressionsModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 23040  - [39m2026/05/28 16:25:26 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 23040  - [39m2026/05/28 16:25:26 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mSenderMailboxesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 23040  - [39m2026/05/28 16:25:26 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mSendTasksModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 23040  - [39m2026/05/28 16:25:26 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mHealthController {/api/health}:[39m[38;5;3m +9ms[39m
+[32m[Nest] 23040  - [39m2026/05/28 16:25:26 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/health, GET} route[39m[38;5;3m +2ms[39m
+[32m[Nest] 23040  - [39m2026/05/28 16:25:26 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/api}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 23040  - [39m2026/05/28 16:25:26 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/register, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 23040  - [39m2026/05/28 16:25:26 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/login, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 23040  - [39m2026/05/28 16:25:26 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/me, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 23040  - [39m2026/05/28 16:25:26 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mSenderMailboxesController {/api/sender-mailboxes}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 23040  - [39m2026/05/28 16:25:26 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/sender-mailboxes/test, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 23040  - [39m2026/05/28 16:25:26 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/sender-mailboxes, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 23040  - [39m2026/05/28 16:25:26 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/sender-mailboxes, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 23040  - [39m2026/05/28 16:25:26 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mRecipientsController {/api/recipients}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 23040  - [39m2026/05/28 16:25:26 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/recipients/import, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 23040  - [39m2026/05/28 16:25:26 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/recipients, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 23040  - [39m2026/05/28 16:25:26 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mRecipientGroupsController {/api/recipient-groups}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 23040  - [39m2026/05/28 16:25:26 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/recipient-groups, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 23040  - [39m2026/05/28 16:25:26 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mTemplatesController {/api/templates}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 23040  - [39m2026/05/28 16:25:26 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/templates, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 23040  - [39m2026/05/28 16:25:26 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/templates, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 23040  - [39m2026/05/28 16:25:26 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/templates/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 23040  - [39m2026/05/28 16:25:26 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/templates/:id/preview, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 23040  - [39m2026/05/28 16:25:26 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUnsubscribeListController {/api/unsubscribe-list}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 23040  - [39m2026/05/28 16:25:26 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/unsubscribe-list, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 23040  - [39m2026/05/28 16:25:26 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/unsubscribe-list, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 23040  - [39m2026/05/28 16:25:26 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/unsubscribe-list, DELETE} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 23040  - [39m2026/05/28 16:25:26 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mBlacklistController {/api/blacklist}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 23040  - [39m2026/05/28 16:25:26 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/blacklist, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 23040  - [39m2026/05/28 16:25:26 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/blacklist, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 23040  - [39m2026/05/28 16:25:26 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/blacklist, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 23040  - [39m2026/05/28 16:25:26 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mSendTasksController {/api/send-tasks}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 23040  - [39m2026/05/28 16:25:26 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/send-tasks, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 23040  - [39m2026/05/28 16:25:26 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/send-tasks, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 23040  - [39m2026/05/28 16:25:26 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/send-tasks/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 23040  - [39m2026/05/28 16:25:26 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/send-tasks/:id/items, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 23040  - [39m2026/05/28 16:25:26 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/send-tasks/:id/pause, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 23040  - [39m2026/05/28 16:25:26 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/send-tasks/:id/resume, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 23040  - [39m2026/05/28 16:25:26 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/send-tasks/:id/stop, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 23040  - [39m2026/05/28 16:25:26 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/send-tasks/:id/failed-export, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 23040  - [39m2026/05/28 16:25:26 [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +23ms[39m
+[2J[3J[H[[90m16:46:51[0m] File change detected. Starting incremental compilation...
+
+[[90m16:46:51[0m] Found 0 errors. Watching for file changes.
+
+[2J[3J[H[[90m16:46:52[0m] File change detected. Starting incremental compilation...
+
+[32m[Nest] 29380  - [39m2026/05/28 16:46:53 [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 29380  - [39m2026/05/28 16:46:53 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPrismaModule dependencies initialized[39m[38;5;3m +20ms[39m
+[32m[Nest] 29380  - [39m2026/05/28 16:46:53 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +4ms[39m
+[32m[Nest] 29380  - [39m2026/05/28 16:46:53 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mCryptoModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 29380  - [39m2026/05/28 16:46:53 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mRecipientsModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 29380  - [39m2026/05/28 16:46:53 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTemplatesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 29380  - [39m2026/05/28 16:46:53 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mSuppressionsModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 29380  - [39m2026/05/28 16:46:53 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 29380  - [39m2026/05/28 16:46:53 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mSenderMailboxesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 29380  - [39m2026/05/28 16:46:53 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mSendTasksModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 29380  - [39m2026/05/28 16:46:53 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mHealthController {/api/health}:[39m[38;5;3m +8ms[39m
+[32m[Nest] 29380  - [39m2026/05/28 16:46:53 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/health, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 29380  - [39m2026/05/28 16:46:53 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/api}:[39m[38;5;3m +1ms[39m
+[32m[Nest] 29380  - [39m2026/05/28 16:46:53 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/register, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 29380  - [39m2026/05/28 16:46:53 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/login, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 29380  - [39m2026/05/28 16:46:53 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/me, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 29380  - [39m2026/05/28 16:46:53 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mSenderMailboxesController {/api/sender-mailboxes}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 29380  - [39m2026/05/28 16:46:53 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/sender-mailboxes/test, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 29380  - [39m2026/05/28 16:46:53 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/sender-mailboxes, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 29380  - [39m2026/05/28 16:46:53 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/sender-mailboxes, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 29380  - [39m2026/05/28 16:46:53 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mRecipientsController {/api/recipients}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 29380  - [39m2026/05/28 16:46:53 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/recipients/import, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 29380  - [39m2026/05/28 16:46:53 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/recipients, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 29380  - [39m2026/05/28 16:46:53 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mRecipientGroupsController {/api/recipient-groups}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 29380  - [39m2026/05/28 16:46:53 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/recipient-groups, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 29380  - [39m2026/05/28 16:46:53 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mTemplatesController {/api/templates}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 29380  - [39m2026/05/28 16:46:53 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/templates, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 29380  - [39m2026/05/28 16:46:53 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/templates, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 29380  - [39m2026/05/28 16:46:53 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/templates/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 29380  - [39m2026/05/28 16:46:53 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/templates/:id/preview, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 29380  - [39m2026/05/28 16:46:53 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUnsubscribeListController {/api/unsubscribe-list}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 29380  - [39m2026/05/28 16:46:53 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/unsubscribe-list, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 29380  - [39m2026/05/28 16:46:53 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/unsubscribe-list, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 29380  - [39m2026/05/28 16:46:53 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/unsubscribe-list, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 29380  - [39m2026/05/28 16:46:53 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mBlacklistController {/api/blacklist}:[39m[38;5;3m +1ms[39m
+[32m[Nest] 29380  - [39m2026/05/28 16:46:53 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/blacklist, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 29380  - [39m2026/05/28 16:46:53 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/blacklist, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 29380  - [39m2026/05/28 16:46:53 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/blacklist, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 29380  - [39m2026/05/28 16:46:53 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mSendTasksController {/api/send-tasks}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 29380  - [39m2026/05/28 16:46:53 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/send-tasks, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 29380  - [39m2026/05/28 16:46:53 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/send-tasks, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 29380  - [39m2026/05/28 16:46:53 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/send-tasks/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 29380  - [39m2026/05/28 16:46:53 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/send-tasks/:id/items, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 29380  - [39m2026/05/28 16:46:53 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/send-tasks/:id/pause, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 29380  - [39m2026/05/28 16:46:53 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/send-tasks/:id/resume, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 29380  - [39m2026/05/28 16:46:53 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/send-tasks/:id/stop, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 29380  - [39m2026/05/28 16:46:53 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/send-tasks/:id/failed-export, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 29380  - [39m2026/05/28 16:46:53 [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +19ms[39m
