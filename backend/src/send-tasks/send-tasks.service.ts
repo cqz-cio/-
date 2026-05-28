@@ -34,7 +34,7 @@ export class SendTasksService {
     }
 
     const scheduledAt = input.scheduledAt ? new Date(input.scheduledAt) : new Date();
-    const dailyLimit = input.dailyLimit ?? mailbox.dailyLimit;
+    const dailyLimit = Math.min(input.dailyLimit ?? mailbox.dailyLimit, mailbox.dailyLimit);
     const sendIntervalSeconds = input.sendIntervalSeconds ?? mailbox.sendIntervalSeconds;
     const items: Array<Omit<SendTaskItemRecord, "id" | "createdAt" | "updatedAt" | "retryCount">> = [];
     let skippedCount = 0;

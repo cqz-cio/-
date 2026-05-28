@@ -79,10 +79,13 @@ export class SendTaskProcessorService {
       await this.repository.markItemFailed(context.task.id, context.item.id, now, reason, code);
     }
 
-    await this.repository.scheduleNextPendingItem(
-      context.task.id,
-      new Date(now.getTime() + context.task.sendIntervalSeconds * 1000),
-    );
+    const currentTask = await this.repository.getTask(context.item.userId, context.task.id);
+    if (currentTask?.status === "pending" || currentTask?.status === "running") {
+      await this.repository.scheduleNextPendingItem(
+        context.task.id,
+        new Date(now.getTime() + context.task.sendIntervalSeconds * 1000),
+      );
+    }
 
     return { processed: 1 };
   }
@@ -91,7 +94,8 @@ export class SendTaskProcessorService {
     if (context.task.status !== "pending" && context.task.status !== "running") {
       return false;
     }
-    return (await this.repository.countSenderMailboxAttemptsToday(context.senderMailbox.id, now)) < context.task.dailyLimit;
+    const dailyLimit = Math.min(context.task.dailyLimit, context.senderMailbox.dailyLimit);
+    return (await this.repository.countSenderMailboxAttemptsToday(context.senderMailbox.id, now)) < dailyLimit;
   }
 
   private formatFrom(mailbox: SenderMailboxRecord) {

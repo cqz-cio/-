@@ -234,6 +234,18 @@ export class InMemorySendTasksRepository implements SendTasksRepository {
     return updated;
   }
 
+  private async updateTaskAfterItemAttempt(taskId: string, data: Partial<SendTaskRecord>) {
+    const task = this.tasks.get(taskId);
+    if (!task) return;
+    const updated = {
+      ...task,
+      ...data,
+      status: task.status === "pending" ? "running" : task.status,
+      updatedAt: new Date(),
+    };
+    this.tasks.set(taskId, updated);
+  }
+
   async cancelPendingItems(userId: string, taskId: string, now: Date) {
     let count = 0;
     for (const item of await this.listItems(userId, taskId)) {
@@ -279,8 +291,8 @@ export class InMemorySendTasksRepository implements SendTasksRepository {
     const item = this.items.get(itemId);
     const task = this.tasks.get(taskId);
     if (!item || TERMINAL_ITEM_STATUSES.includes(item.status)) return;
-    if (item) this.items.set(itemId, { ...item, status: "success", sentAt: now, smtpResponse, updatedAt: now });
-    if (task) this.tasks.set(taskId, { ...task, status: "running", successCount: task.successCount + 1, lastSentAt: now, updatedAt: now });
+    this.items.set(itemId, { ...item, status: "success", sentAt: now, smtpResponse, updatedAt: now });
+    if (task) await this.updateTaskAfterItemAttempt(taskId, { successCount: task.successCount + 1, lastSentAt: now });
     await this.completeTaskIfDone(taskId, now);
   }
 
@@ -288,8 +300,8 @@ export class InMemorySendTasksRepository implements SendTasksRepository {
     const item = this.items.get(itemId);
     const task = this.tasks.get(taskId);
     if (!item || TERMINAL_ITEM_STATUSES.includes(item.status)) return;
-    if (item) this.items.set(itemId, { ...item, status: "failed", failedAt: now, failureReason: reason, failureCode: code ?? null, updatedAt: now });
-    if (task) this.tasks.set(taskId, { ...task, status: "running", failedCount: task.failedCount + 1, lastSentAt: now, updatedAt: now });
+    this.items.set(itemId, { ...item, status: "failed", failedAt: now, failureReason: reason, failureCode: code ?? null, updatedAt: now });
+    if (task) await this.updateTaskAfterItemAttempt(taskId, { failedCount: task.failedCount + 1, lastSentAt: now });
     await this.completeTaskIfDone(taskId, now);
   }
 
@@ -297,8 +309,8 @@ export class InMemorySendTasksRepository implements SendTasksRepository {
     const item = this.items.get(itemId);
     const task = this.tasks.get(taskId);
     if (!item || TERMINAL_ITEM_STATUSES.includes(item.status)) return;
-    if (item) this.items.set(itemId, { ...item, status: "skipped", skippedAt: now, failureReason: reason, updatedAt: now });
-    if (task) this.tasks.set(taskId, { ...task, skippedCount: task.skippedCount + 1, updatedAt: now });
+    this.items.set(itemId, { ...item, status: "skipped", skippedAt: now, failureReason: reason, updatedAt: now });
+    if (task) await this.updateTaskAfterItemAttempt(taskId, { skippedCount: task.skippedCount + 1 });
     await this.completeTaskIfDone(taskId, now);
   }
 
@@ -416,6 +428,17 @@ export class PrismaSendTasksRepository implements SendTasksRepository {
     return task;
   }
 
+  private async updateTaskAfterItemAttempt(taskId: string, data: Prisma.SendTaskUpdateManyMutationInput) {
+    await this.prisma.sendTask.updateMany({
+      where: { id: taskId },
+      data,
+    });
+    await this.prisma.sendTask.updateMany({
+      where: { id: taskId, status: "pending" },
+      data: { status: "running" },
+    });
+  }
+
   async cancelPendingItems(userId: string, taskId: string, now: Date) {
     const result = await this.prisma.sendTaskItem.updateMany({
       where: { userId, taskId, status: { in: ["pending", "sending"] } },
@@ -469,7 +492,7 @@ export class PrismaSendTasksRepository implements SendTasksRepository {
       data: { status: "success", sentAt: now, smtpResponse },
     });
     if (updated.count === 0) return;
-    await this.prisma.sendTask.update({ where: { id: taskId }, data: { status: "running", successCount: { increment: 1 }, lastSentAt: now } });
+    await this.updateTaskAfterItemAttempt(taskId, { successCount: { increment: 1 }, lastSentAt: now });
     await this.completeTaskIfDone(taskId, now);
   }
 
@@ -479,7 +502,7 @@ export class PrismaSendTasksRepository implements SendTasksRepository {
       data: { status: "failed", failedAt: now, failureReason: reason, failureCode: code ?? null },
     });
     if (updated.count === 0) return;
-    await this.prisma.sendTask.update({ where: { id: taskId }, data: { status: "running", failedCount: { increment: 1 }, lastSentAt: now } });
+    await this.updateTaskAfterItemAttempt(taskId, { failedCount: { increment: 1 }, lastSentAt: now });
     await this.completeTaskIfDone(taskId, now);
   }
 
@@ -489,7 +512,7 @@ export class PrismaSendTasksRepository implements SendTasksRepository {
       data: { status: "skipped", skippedAt: now, failureReason: reason },
     });
     if (updated.count === 0) return;
-    await this.prisma.sendTask.update({ where: { id: taskId }, data: { skippedCount: { increment: 1 } } });
+    await this.updateTaskAfterItemAttempt(taskId, { skippedCount: { increment: 1 } });
     await this.completeTaskIfDone(taskId, now);
   }
 
